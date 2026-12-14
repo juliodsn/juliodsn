@@ -1,7 +1,7 @@
 <h1 align="left">Hi, I'm Júlio Neves <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" alt="Waving hand"></h1>
 
 <p align="center">
-  <img width="750" src="https://i.pinimg.com/originals/f5/8f/e8/f58fe8e19a7e25ddf0c459a3599261d6.gif" alt="Programming Pixel Art" />
+  <img width="750" src="./assets/data-engineer-pixel.gif" alt="Animated Data Engineer Pixel Art" />
 </p>
 
 <p align="center">
