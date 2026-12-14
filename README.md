@@ -114,10 +114,6 @@
   <p align="center"><b>Note:</b> Top languages reflect public repository contents, not skill level. Activity on this account may not reflect my full professional history.</p>
 </details>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=juliodsn&amp;theme=github-dark&amp;hide_border=true" alt="GitHub contribution activity graph" width="100%"/>
-</p>
-
 ## 🤝 Let's Connect
 
 <p align="center">
