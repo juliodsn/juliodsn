@@ -119,12 +119,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/j%C3%BAliodsneves/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logoColor=white"/></a>
   <a href="mailto:juliodsneves@hotmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge"/></a>
-  <a href="https://github.com/juliodsn"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/></a>
   <a href="https://www.instagram.com/julionevesz/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white"/></a>
-</p>
-
-<p align="center">
-  <sub>Previously <a href="https://github.com/juliosn">@juliosn</a> · Same curiosity, new chapter in data.</sub>
 </p>
 
 <hr/>
